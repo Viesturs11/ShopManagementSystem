@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.AddProduct">
+   <children>
+      <ImageView fitHeight="493.0" fitWidth="653.0" opacity="0.22" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../Desktop/admin_all.jpg" />
+         </image>
+      </ImageView>
+      <Label layoutX="148.0" layoutY="61.0" text="Add Product">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="78.0" layoutY="122.0" text="Name" />
+      <Label layoutX="78.0" layoutY="157.0" text="Pic" />
+      <Label layoutX="78.0" layoutY="191.0" text="Count" />
+      <Button fx:id="addProduct" layoutX="236.0" layoutY="236.0" mnemonicParsing="false" onAction="#addProduct" style="-fx-background-color: #10693d;" text="Add" textFill="WHITE" />
+      <TextField fx:id="name" layoutX="125.0" layoutY="118.0" />
+      <TextField fx:id="pic" layoutX="125.0" layoutY="153.0" />
+      <TextField fx:id="count" layoutX="125.0" layoutY="188.0" />
+      <Label fx:id="message" layoutX="217.0" layoutY="315.0" textFill="#e00606" />
+      <Button fx:id="goBack" layoutX="179.0" layoutY="236.0" mnemonicParsing="false" onAction="#goBack" style="-fx-background-color: #10693d;" text="Back" textFill="WHITE" />
+   </children>
+</AnchorPane>

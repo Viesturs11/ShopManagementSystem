@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.LoginController">
+   <children>
+      <ImageView fitHeight="419.0" fitWidth="900.0" layoutX="-15.0" layoutY="-5.0" opacity="0.12" pickOnBounds="true" preserveRatio="true" style="-fx-scale-z: -100;" AnchorPane.rightAnchor="-485.0">
+         <image>
+            <Image url="@../../../../Desktop/login_background.jpg" />
+         </image>
+      </ImageView>
+      <Label layoutX="156.0" layoutY="25.0" text="Meža Bite">
+         <font>
+            <Font size="20.0" />
+         </font></Label>
+      <Button id="loginButton" fx:id="loginButton" layoutX="220.0" layoutY="246.0" mnemonicParsing="false" onAction="#login" style="-fx-background-color: #10693d;" styleClass="my-button" text="Login" textFill="WHITE" />
+      <Label layoutX="133.0" layoutY="77.0" text="Username" textFill="#10693d" />
+      <Label layoutX="133.0" layoutY="157.0" text="Password" textFill="#10693d" />
+      <TextField fx:id="loginUsername" layoutX="133.0" layoutY="102.0" />
+      <TextField fx:id="loginPassword" layoutX="133.0" layoutY="187.0" />
+      <Label fx:id="message" layoutX="133.0" layoutY="299.0" textFill="#f80202" />
+      <Label id="signupmessage" fx:id="signupmessage" layoutX="163.0" layoutY="362.0" text="Do not have account?" />
+      <Button id="signUpButton" fx:id="signUpButton" layoutX="302.0" layoutY="356.0" mnemonicParsing="false" onAction="#registerClient" style="-fx-background-color: #10693d;" text="SignUp" textFill="WHITE" />
+      <ImageView fitHeight="125.0" fitWidth="128.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../Downloads/Meza_bite__logo_krasains__internetam__-01.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

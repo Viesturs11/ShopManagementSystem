@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.HistoryChart">
+   <children>
+      <LineChart fx:id="productLineChart" layoutX="50.0" layoutY="33.0">
+        <xAxis>
+            <CategoryAxis label="Product Name" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Purchase Count" />
+        </yAxis>
+      </LineChart>
+   </children>
+</AnchorPane>
